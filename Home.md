@@ -14,7 +14,8 @@
 2.1 Write code to remove duplicates from an unsorted linked list. What if you cannot use a temporary buffer?  
 2.2 Implement an algorithm to find the k-th last element of a singly linked list.  
 2.3 Given access only to a node, implement an algorithm to delete that node in the middle of a singly linked list.  
-!! 2.4 Write a program to partition a linked list around a value of x, such that all nodes less than x come before all nodes greater than or equal to x.  
+2.4 Write a program to partition a linked list around a value of x, such that all nodes less than x come before all nodes greater than or equal to x.  
 2.5 Given two decimal numbers in a linked list where each node contains a single digit, write a program that sums up two numbers.  
 2.6 Implement a method to check if a linked list is a palindrome.  
+2.7 Given two singly linked lists, write a program that finds the intersecting node.
 2.8 Given a circular linked list, implement an algorithm which returns the node at the beginning of the loop. e.g., INPUT: a -> b -> c -> d -> e -> c, and OUTPUT: c.  
