@@ -7,3 +7,5 @@
 1.5 Write a program to determine if two strings are one or zero edits away from each other (insert, delete, or replace).  
 1.6 Write a method to compress a string using counts of repeated chars, e.g., aabcccccaaa becomes a2b1c5a3.  
 1.7 Given an image represented by an NxN matrix, write a method to rotate the image by 90 degrees; in-place, in O(1) space.  
+1.8 Given an NxN matrix, write a program to set entire row and column to 0 if an element has a value of 0.  
+1.9 Given two strings, write a program to determine if a string is a rotation of the other using isSubstring method.  
